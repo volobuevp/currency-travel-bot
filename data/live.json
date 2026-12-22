@@ -1,0 +1,25 @@
+{
+  "success": true,
+  "terms": "https://exchangerate.host/terms",
+  "privacy": "https://exchangerate.host/privacy",
+  "timestamp": 1797878554,
+  "source": "RUB",
+  "quotes": {
+    "RUBUSD": 0.012048,
+    "RUBEUR": 0.011281,
+    "RUBCNY": 0.0803,
+    "RUBGBP": 0.009426,
+    "RUBJPY": 1.948544,
+    "RUBCHF": 0.010462,
+    "RUBTRY": 0.618189,
+    "RUBKZT": 5.593366,
+    "RUBGEL": 0.031181,
+    "RUBAED": 0.044247,
+    "RUBRSD": 1.319884,
+    "RUBTHB": 0.412724,
+    "RUBVND": 313.703764,
+    "RUBAMD": 4.314686,
+    "RUBBYN": 0.036471,
+    "RUBINR": 1.110162
+  }
+}
